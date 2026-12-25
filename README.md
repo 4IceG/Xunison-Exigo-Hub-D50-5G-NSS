@@ -75,8 +75,8 @@ Instalacja oprogramowania / Procedura przywracania
 - skonfigurować Wi-Fi/hasła
 
 + #### LuCI theme / Motyw LuCI
-> Main theme: Bootstrap.   
-> Główny motyw: Bootstrap.
+> Main theme: Bootstrap (+Footstrap +Outline).   
+> Główny motyw: Bootstrap (+Footstrap +Outline).
 
 + #### My modifications / Moje modyfikacje
 > I installed the [luci-app-exigo-hub-d50-5g-nss](https://github.com/4IceG/luci-app-exigo-hub-d50-5g-nss/tree/main) package (it configures router and my packages).   
