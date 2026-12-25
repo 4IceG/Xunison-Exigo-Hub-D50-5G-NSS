@@ -10,9 +10,9 @@ My OpenWrt SNAPSHOT / LuCI Main build for the Xunison Exigo Hub D50 5G router [B
 ![GitHub forks](https://img.shields.io/github/forks/4IceG/Xunison-Exigo-Hub-D50-5G-NSS?style=flat-square)
 ![GitHub All Releases](https://img.shields.io/github/downloads/4IceG/Xunison-Exigo-Hub-D50-5G-NSS/total)
 
-### <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_United_Kingdom.png" height="24"> Languages ​​available in test images / <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_Poland.png" height="24"> Dostępne języki w obrazach testowych
+### <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_United_Kingdom.png" height="24"> Languages ​​available in images / <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_Poland.png" height="24"> Dostępne języki w obrazach
 
-<img src="https://hatscripts.github.io/circle-flags/flags/pl.svg" width="36" title="Polish (Polski)" alt="Polish language" /> <img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="36" title="Enlish (Angielski)" alt="English language" />
+<img src="https://hatscripts.github.io/circle-flags/flags/pl.svg" width="36" title="Polish (Polski)" alt="Polish language" /> <img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="36" title="Enlish (Angielski)" alt="English language" /> <img src="https://hatscripts.github.io/circle-flags/flags/es.svg" width="36" title="Spanish (Español)" alt="Spanish language" />
 <!--
 
 ### <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_United_Kingdom.png" height="24"> Languages available / <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_Poland.png" height="24"> Dostępne języki
@@ -86,7 +86,7 @@ Instalacja oprogramowania / Procedura przywracania
 > [Quectel-mhi-NSS-drivers-for-6.18-kernel](https://github.com/LS3434/Quectel-mhi-NSS-drivers-for-6.18-kernel) (mhi_q + rmnet-nss) + [wwand](https://github.com/ddimension/wwand) + [luci-app-exigo-hub-d50-5g-nss](https://github.com/4IceG/luci-app-exigo-hub-d50-5g-nss)
 
 ### <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_United_Kingdom.png" height="24"> Preview / <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_Poland.png" height="24"> Podgląd
-Coming soon.. / Niebawem..
+![](https://github.com/4IceG/Personal_data/blob/master/5G/Xunison_NSS.png?raw=true)
 
 ## <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_United_Kingdom.png" height="24"> Thanks to / <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_Poland.png" height="24"> Podziękowania dla
 - [kuncy7](https://github.com/kuncy7)
